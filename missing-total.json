@@ -1,0 +1,16 @@
+{
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "INVOICE\nInvoice number: DEMO-1042\nInvoice date: 10 December 2026",
+  "pages": [{ "pageNumber": 1 }],
+  "documents": [
+    {
+      "docType": "invoice",
+      "fields": {
+        "InvoiceId": { "type": "string", "valueString": "DEMO-1042", "confidence": 0.98 },
+        "InvoiceDate": { "type": "date", "valueDate": "2026-12-10", "confidence": 0.97 }
+      }
+    }
+  ]
+}

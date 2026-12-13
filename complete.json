@@ -1,0 +1,59 @@
+{
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "INVOICE\nExample Office Supplies GmbH, Musterbogen 12, 20457 Hamburg, Germany\nBill to: Harborline Design Studio GmbH, Musterstieg 8, 20095 Hamburg, Germany\nInvoice number: DEMO-1042\nInvoice date: 10 December 2026\nDelivery date: 10 December 2026\nDue date: 9 January 2027\nPurchase order: PO-3781\nNB-A5-01 A5 ruled notebook 10 €6.00 €60.00\nPN-BLK-04 Black gel pen set 4 €7.50 €30.00\nFL-A4-02 A4 document folder 2 €10.00 €20.00\nSubtotal: €110.00\nShipping: €10.00\nNet total: €120.00\nVAT (19%): €22.80\nInvoice total: €142.80",
+  "pages": [{ "pageNumber": 1 }],
+  "documents": [
+    {
+      "docType": "invoice",
+      "fields": {
+        "InvoiceId": { "type": "string", "valueString": "DEMO-1042", "confidence": 0.98 },
+        "InvoiceDate": { "type": "date", "valueDate": "2026-12-10", "confidence": 0.97 },
+        "InvoiceTotal": {
+          "type": "currency",
+          "valueCurrency": { "amount": 142.80, "currencyCode": "EUR" },
+          "confidence": 0.96
+        },
+        "Items": {
+          "type": "array",
+          "valueArray": [
+            {
+              "type": "object",
+              "valueObject": {
+                "Description": { "type": "string", "valueString": "A5 ruled notebook" },
+                "Quantity": { "type": "number", "valueNumber": 10 },
+                "Amount": {
+                  "type": "currency",
+                  "valueCurrency": { "amount": 60.00, "currencyCode": "EUR" }
+                }
+              }
+            },
+            {
+              "type": "object",
+              "valueObject": {
+                "Description": { "type": "string", "valueString": "Black gel pen set" },
+                "Quantity": { "type": "number", "valueNumber": 4 },
+                "Amount": {
+                  "type": "currency",
+                  "valueCurrency": { "amount": 30.00, "currencyCode": "EUR" }
+                }
+              }
+            },
+            {
+              "type": "object",
+              "valueObject": {
+                "Description": { "type": "string", "valueString": "A4 document folder" },
+                "Quantity": { "type": "number", "valueNumber": 2 },
+                "Amount": {
+                  "type": "currency",
+                  "valueCurrency": { "amount": 20.00, "currencyCode": "EUR" }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
